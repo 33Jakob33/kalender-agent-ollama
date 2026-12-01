@@ -1,0 +1,8 @@
+PySide6>=6.8,<7
+ollama>=0.5,<1
+pydantic>=2,<3
+python-dotenv>=1,<2
+google-api-python-client>=2,<3
+google-auth-httplib2>=0.2,<1
+google-auth-oauthlib>=1.2,<2
+tzdata>=2025.1
